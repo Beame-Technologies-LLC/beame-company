@@ -24,7 +24,7 @@
   "legalName": "Beame Technologies LLC",
   "url": "https://beametechnologies.com/",
   "logo": "https://beametechnologies.com/icon-192.png",
-  "email": "management@beametechnologies.com",
+  "email": "support@ofmephotos.com",
   "foundingDate": "2026",
   "description": "Beame Technologies LLC is the company behind OfMe, an app that connects people with nearby photographers for photo sessions at their spot.",
   "address": { "@type": "PostalAddress", "addressRegion": "WY", "addressCountry": "US" },
@@ -49,6 +49,7 @@
   .kicker { display:inline-block; font-size:13px; font-weight:800; letter-spacing:2.5px; text-transform:uppercase; color:var(--coral-deep); background:#fff; border:1px solid var(--line); border-radius:999px; padding:7px 16px; }
   .brand { font-size:clamp(44px,8vw,86px); font-weight:800; letter-spacing:-2px; line-height:1.02; margin-top:22px; }
   .brand span { color:var(--coral); }
+  .tmk { font-size:.28em; vertical-align:super; margin-left:2px; letter-spacing:0; }
   .lede { font-size:clamp(18px,2.4vw,22px); color:var(--muted); font-weight:700; max-width:660px; margin:18px auto 0; }
   .cta { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:30px; }
   .btn { display:inline-flex; align-items:center; gap:10px; text-decoration:none; font-weight:800; font-size:17px; border-radius:999px; padding:15px 28px; transition:transform .15s ease, box-shadow .15s ease; }
@@ -103,7 +104,7 @@
   footer { padding:44px 0 48px; font-size:14px; color:var(--muted); }
   footer nav a { color:var(--coral-deep); font-weight:700; text-decoration:none; margin:0 9px; }
   footer .legal { margin-top:12px; }
-  footer .tm { margin-top:6px; font-size:12px; }
+  footer .tm { margin-top:6px; font-size:12px; max-width:720px; margin-left:auto; margin-right:auto; }
 
   @media (max-width:760px){
     .hero { padding-top:52px; }
@@ -112,7 +113,7 @@
     .product { border-radius:26px; padding:36px 18px 32px; }
     .ofme img { width:44px; height:44px; border-radius:12px; }
     .contact { border-radius:26px; margin-left:0; margin-right:0; padding:40px 18px; }
-    .contact .btn.primary { font-size:15px; padding:14px 18px; }
+    .contact .btn.primary { font-size:clamp(14px,4.2vw,16px); padding:14px 20px; white-space:nowrap; }
     footer nav a { display:inline-block; margin:4px 8px; }
   }
   @media (prefers-reduced-motion:reduce){ html { scroll-behavior:auto; } .btn { transition:none; } }
@@ -123,7 +124,7 @@
 <header class="hero">
   <div class="wrap">
     <div class="kicker">Beame Technologies LLC</div>
-    <h1 class="brand">The company behind <span>OfMe</span></h1>
+    <h1 class="brand">The company behind <span>OfMe<sup class="tmk">™</sup></span></h1>
     <p class="lede">We build the app that puts a photographer at your spot. Request a shoot, watch your photographer arrive, and keep every photo in your private album.</p>
     <div class="cta">
       <a class="btn primary" href="https://ofmephotos.com/">Visit ofmephotos.com ›</a>
@@ -188,17 +189,12 @@
     <div class="eyebrow">The company</div>
     <h2 id="co">Beame Technologies LLC</h2>
     <p class="sub">Beame Technologies develops and operates OfMe. We build the app, run the platform behind it, and support the customers and independent photographers who use it.</p>
-    <div class="facts">
-      <div class="fact"><div class="k">Legal name</div><div class="v">Beame Technologies LLC</div></div>
-      <div class="fact"><div class="k">Organized in</div><div class="v">Wyoming, USA</div></div>
-      <div class="fact"><div class="k">Our product</div><div class="v"><a href="https://ofmephotos.com/">OfMe</a>, on the App Store and Google&nbsp;Play</div></div>
-    </div>
 
     <div class="contact">
       <h2>Get in touch</h2>
-      <p>Business, partnership and press questions come straight to our team.</p>
-      <a class="btn primary" href="mailto:management@beametechnologies.com">management@beametechnologies.com</a>
-      <p class="small">Using the app? <a href="https://ofmephotos.com/support.html">OfMe Support</a> is the fastest way to reach us.</p>
+      <p>Questions about OfMe, partnerships or press come straight to our team.</p>
+      <a class="btn primary" href="mailto:support@ofmephotos.com">support@ofmephotos.com</a>
+      <p class="small">You can also reach us through <a href="https://ofmephotos.com/support.html">OfMe Support</a>.</p>
     </div>
   </section>
 </main>
@@ -212,7 +208,7 @@
     <a href="https://ofmephotos.com/terms.html">Terms of Service</a>
   </nav>
   <div class="legal">© 2026 Beame Technologies LLC. All rights reserved. OfMe is a product of Beame Technologies LLC.</div>
-  <div class="tm">Apple and the App Store are trademarks of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</div>
+  <div class="tm">OfMe and the OfMe logo are trademarks of Beame Technologies LLC. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</div>
 </footer>
 
 <script>
