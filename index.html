@@ -3,113 +3,233 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Beame Technologies LLC</title>
-<meta name="description" content="Beame Technologies LLC builds on-demand photography technology, connecting people with nearby professional photographers for in-person photo sessions.">
+<title>Beame Technologies LLC, the company behind OfMe</title>
+<meta name="description" content="Beame Technologies LLC is the company behind OfMe, the app that sends a nearby photographer to your spot and delivers every photo to your private album.">
 <link rel="canonical" href="https://beametechnologies.com/">
+<meta name="theme-color" content="#FDF6EC">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Beame Technologies">
-<meta property="og:title" content="Beame Technologies LLC">
-<meta property="og:description" content="On-demand photography technology. We connect people with nearby professional photographers for in-person sessions.">
+<meta property="og:title" content="Beame Technologies LLC, the company behind OfMe">
+<meta property="og:description" content="We make OfMe: a photographer at your spot, and every photo in your private album.">
 <meta property="og:url" content="https://beametechnologies.com/">
+<meta property="og:image" content="https://beametechnologies.com/media/hero-phones.webp">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Beame Technologies LLC",
+  "legalName": "Beame Technologies LLC",
   "url": "https://beametechnologies.com/",
+  "logo": "https://beametechnologies.com/icon-192.png",
   "email": "management@beametechnologies.com",
   "foundingDate": "2026",
-  "description": "Beame Technologies LLC builds on-demand photography technology, connecting people with nearby professional photographers for in-person photo sessions.",
-  "address": { "@type": "PostalAddress", "addressRegion": "WY", "addressCountry": "US" }
+  "description": "Beame Technologies LLC is the company behind OfMe, an app that connects people with nearby photographers for photo sessions at their spot.",
+  "address": { "@type": "PostalAddress", "addressRegion": "FL", "addressCountry": "US" },
+  "brand": { "@type": "Brand", "name": "OfMe", "url": "https://ofmephotos.com/" },
+  "sameAs": ["https://ofmephotos.com/"]
 }
 </script>
+<link rel="preload" href="/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  :root {
-    --cream: #FDF6EC;
-    --navy: #312F4F;
-    --coral: #B23A2E;
-    --teal: #2FA795;
-    --rule: #E6DCCB;
+  @font-face { font-family:'Nunito'; font-style:normal; font-weight:400 800; font-display:swap; src:url(/fonts/nunito-latin.woff2) format('woff2'); }
+  :root { --coral:#F2685C; --coral-deep:#BF4336; --cream:#FDF6EC; --navy:#312F4F; --yellow:#F5B940; --teal:#2FA795; --muted:#6F6C8F; --line:#F0E1D2; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { font-family:'Nunito',system-ui,sans-serif; background:var(--cream); color:var(--navy); line-height:1.6; text-align:center; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; }
+  .wrap { max-width:980px; margin:0 auto; padding:0 24px; }
+
+  /* ---------- hero ---------- */
+  .hero { position:relative; overflow:hidden; padding:72px 0 0; }
+  .hero::before { content:""; position:absolute; inset:-30% -10% auto; height:520px; z-index:-1;
+    background:radial-gradient(closest-side, rgba(242,104,92,.20), transparent 70%), radial-gradient(closest-side at 80% 40%, rgba(245,185,64,.22), transparent 70%); }
+  .kicker { display:inline-block; font-size:13px; font-weight:800; letter-spacing:2.5px; text-transform:uppercase; color:var(--coral-deep); background:#fff; border:1px solid var(--line); border-radius:999px; padding:7px 16px; }
+  .brand { font-size:clamp(44px,8vw,86px); font-weight:800; letter-spacing:-2px; line-height:1.02; margin-top:22px; }
+  .brand span { color:var(--coral); }
+  .lede { font-size:clamp(18px,2.4vw,22px); color:var(--muted); font-weight:700; max-width:660px; margin:18px auto 0; }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:30px; }
+  .btn { display:inline-flex; align-items:center; gap:10px; text-decoration:none; font-weight:800; font-size:17px; border-radius:999px; padding:15px 28px; transition:transform .15s ease, box-shadow .15s ease; }
+  .btn:hover { transform:translateY(-2px); }
+  .btn.primary { background:var(--coral-deep); color:#fff; box-shadow:0 10px 26px rgba(191,67,54,.28); }
+  .btn.ghost { background:#fff; color:var(--navy); border:1px solid var(--line); }
+  .phones { display:block; width:min(1100px,100%); margin:34px auto 0; height:auto;
+    -webkit-mask-image:radial-gradient(ellipse closest-side at 50% 50%, #000 62%, transparent 100%); mask-image:radial-gradient(ellipse closest-side at 50% 50%, #000 62%, transparent 100%); }
+
+  /* ---------- OfMe card ---------- */
+  .section { padding-top:70px; }
+  .eyebrow { font-size:13px; font-weight:800; letter-spacing:2.5px; text-transform:uppercase; color:var(--coral-deep); }
+  h2 { font-size:clamp(28px,4.4vw,42px); font-weight:800; line-height:1.15; margin-top:10px; }
+  .sub { font-size:17px; color:var(--muted); font-weight:700; max-width:640px; margin:14px auto 0; }
+  .product { background:#fff; border:1px solid var(--line); border-radius:32px; padding:46px 28px 40px; margin-top:34px; box-shadow:0 24px 60px rgba(49,47,79,.08); }
+  .ofme { display:flex; align-items:center; justify-content:center; gap:16px; }
+  .ofme img { width:58px; height:58px; border-radius:16px; box-shadow:0 8px 20px rgba(242,104,92,.35); }
+  .ofme b { font-size:clamp(52px,8vw,78px); color:var(--coral); letter-spacing:-2px; line-height:1; font-weight:800; }
+  .product .tag { font-size:20px; font-weight:800; color:var(--coral); margin-top:8px; }
+  .product p.desc { font-size:17px; color:var(--muted); font-weight:700; max-width:600px; margin:16px auto 0; }
+  .stores { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:2px 8px; margin-top:22px; }
+  .stores a { display:inline-flex; }
+
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-top:34px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:24px; padding:28px 24px; }
+  .card .ico { width:52px; height:52px; border-radius:16px; margin:0 auto 14px; display:flex; align-items:center; justify-content:center; font-size:26px; }
+  .card h3 { font-size:19px; font-weight:800; }
+  .card p { font-size:15px; color:var(--muted); font-weight:700; margin-top:8px; }
+  .card a { color:var(--coral-deep); font-weight:800; text-decoration:none; display:inline-block; margin-top:12px; }
+
+  /* ---------- film strip ---------- */
+  .strip { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; max-width:1180px; margin:40px auto 0; padding:0 24px; }
+  .strip figure { position:relative; border-radius:24px; overflow:hidden; background:#EADCCB; aspect-ratio:4/5; }
+  .strip video, .strip img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .strip figcaption { position:absolute; left:0; right:0; bottom:0; padding:40px 16px 18px; color:#fff; font-weight:800; font-size:17px; line-height:1.25;
+    background:linear-gradient(transparent, rgba(20,16,40,.78)); }
+
+  /* ---------- company facts ---------- */
+  .facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-top:34px; }
+  .fact { background:#fff; border:1px solid var(--line); border-radius:22px; padding:22px 18px; }
+  .fact .k { font-size:12px; font-weight:800; letter-spacing:2px; text-transform:uppercase; color:var(--muted); }
+  .fact .v { font-size:18px; font-weight:800; margin-top:6px; }
+  .fact .v a { color:var(--coral-deep); text-decoration:none; word-break:break-word; }
+
+  .contact { background:var(--navy); color:#fff; border-radius:32px; padding:48px 26px; margin-top:70px; }
+  .contact h2 { color:#fff; margin-top:0; }
+  .contact p { color:#D9D6EE; font-weight:700; max-width:560px; margin:12px auto 0; }
+  .contact .btn.primary { margin-top:24px; background:var(--coral); color:#141324; box-shadow:none; max-width:100%; overflow-wrap:anywhere; justify-content:center; }
+  .contact .small { font-size:14px; margin-top:16px; }
+  .contact .small a { color:var(--yellow); font-weight:800; text-decoration:none; }
+
+  footer { padding:44px 0 48px; font-size:14px; color:var(--muted); }
+  footer nav a { color:var(--coral-deep); font-weight:700; text-decoration:none; margin:0 9px; }
+  footer .legal { margin-top:12px; }
+  footer .tm { margin-top:6px; font-size:12px; }
+
+  @media (max-width:760px){
+    .hero { padding-top:52px; }
+    .strip { grid-template-columns:1fr; max-width:460px; }
+    .strip figure { aspect-ratio:4/3; }
+    .product { border-radius:26px; padding:36px 18px 32px; }
+    .ofme img { width:44px; height:44px; border-radius:12px; }
+    .contact { border-radius:26px; margin-left:0; margin-right:0; padding:40px 18px; }
+    .contact .btn.primary { font-size:15px; padding:14px 18px; }
+    footer nav a { display:inline-block; margin:4px 8px; }
   }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--cream);
-    color: var(--navy);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
-  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
-  header { padding: 72px 0 40px; border-bottom: 1px solid var(--rule); }
-  .mark { font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--teal); font-weight: 700; margin: 0 0 14px; }
-  h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.15; margin: 0 0 16px; letter-spacing: -0.02em; }
-  .lede { font-size: clamp(17px, 2.4vw, 20px); margin: 0; color: #4A4766; }
-  section { padding: 40px 0; border-bottom: 1px solid var(--rule); }
-  h2 { font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--coral); margin: 0 0 14px; font-weight: 700; }
-  p { margin: 0 0 16px; }
-  p:last-child { margin-bottom: 0; }
-  ul { margin: 0; padding-left: 20px; }
-  li { margin-bottom: 10px; }
-  a { color: var(--coral); }
-  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px 32px; }
-  .fact .k { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #7C7899; margin-bottom: 4px; }
-  .fact .v { font-weight: 600; }
-  footer { padding: 32px 0 64px; font-size: 14px; color: #7C7899; }
+  @media (prefers-reduced-motion:reduce){ html { scroll-behavior:auto; } .btn { transition:none; } }
 </style>
 </head>
 <body>
-<div class="wrap">
 
-  <header>
-    <p class="mark">Beame Technologies</p>
-    <h1>On-demand photography technology.</h1>
-    <p class="lede">We build software that connects people with nearby professional photographers for real, in-person photo sessions, booked in minutes.</p>
-  </header>
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Beame Technologies LLC</div>
+    <h1 class="brand">The company behind <span>OfMe</span></h1>
+    <p class="lede">We build the app that puts a photographer at your spot. Request a shoot, watch your photographer arrive, and keep every photo in your private album.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://ofmephotos.com/">Visit ofmephotos.com ›</a>
+      <a class="btn ghost" href="#company">About the company</a>
+    </div>
+  </div>
+  <img class="phones" src="/media/hero-phones.webp" width="1280" height="720" alt="The OfMe app on two phones, finding a nearby photographer" fetchpriority="high">
+</header>
 
-  <section>
-    <h2>What we do</h2>
-    <p>Beame Technologies LLC develops and operates a mobile marketplace for on-demand photography. Customers book a session from their phone; a nearby approved photographer travels to them, shoots the session in person, and the finished photos are delivered digitally to the customer.</p>
-    <p>Our platform handles the full experience end to end: matching and dispatch, live arrival tracking, in-app photo capture and delivery, payments, and support for both customers and the independent photographers who work through the platform.</p>
-  </section>
+<main>
+  <section class="section wrap" aria-labelledby="product">
+    <div class="eyebrow">What we make</div>
+    <h2 id="product">One app. A photographer, on&nbsp;demand.</h2>
+    <div class="product">
+      <div class="ofme"><img src="/icon-192.png" alt="" width="58" height="58"><b>OfMe</b><img src="/icon-192.png" alt="" width="58" height="58"></div>
+      <div class="tag">Create an OfMe! 📸</div>
+      <p class="desc">OfMe connects people with nearby photographers for real photo sessions, wherever they are. Photos are taken inside the app and land in the customer's private album as they are shot.</p>
+      <div class="stores">
+        <a href="https://apps.apple.com/us/app/id6795265465" aria-label="Download OfMe on the App Store"><img src="/media/app-store-badge.svg" alt="Download on the App Store" width="150" height="50"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.beametechnologies.keepsake" aria-label="Get OfMe on Google Play"><img src="/media/google-play-badge.png" alt="Get it on Google Play" width="193" height="75"></a>
+      </div>
+    </div>
 
-  <section>
-    <h2>How it works</h2>
-    <ul>
-      <li><strong>Book.</strong> A customer chooses a location, a session length, and a time, now or scheduled.</li>
-      <li><strong>Match.</strong> The request goes to approved photographers nearby who are available to work.</li>
-      <li><strong>Shoot.</strong> The photographer arrives and photographs the session in person.</li>
-      <li><strong>Deliver.</strong> Photos land in the customer's account. Customer privacy is built into the product, not bolted on.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Photographers</h2>
-    <p>Independent photographers use the platform to find paid work near them, on their own schedule, with transparent per-session earnings and no obligation to accept any particular booking. Every photographer meets someone from our team in person and is approved before they can accept work.</p>
-  </section>
-
-  <section>
-    <h2>Company</h2>
-    <div class="facts">
-      <div class="fact"><div class="k">Legal entity</div><div class="v">Beame Technologies LLC</div></div>
-      <div class="fact"><div class="k">Formed</div><div class="v">Wyoming, USA</div></div>
-      <div class="fact"><div class="k">Industry</div><div class="v">Consumer software · Marketplaces</div></div>
-      <div class="fact"><div class="k">Status</div><div class="v">Pre-launch, iOS in testing</div></div>
+    <div class="cards">
+      <div class="card">
+        <div class="ico" style="background:#FDE3DF">📍</div>
+        <h3>For customers</h3>
+        <p>Pick your spot and a session length, then watch your photographer arrive on a live map.</p>
+        <a href="https://ofmephotos.com/how-it-works.html">How OfMe works ›</a>
+      </div>
+      <div class="card">
+        <div class="ico" style="background:#FFF1D6">📸</div>
+        <h3>For photographers</h3>
+        <p>Independent photographers find paid work near them, on their own schedule, and choose which sessions to take.</p>
+        <a href="https://ofmephotos.com/careers.html">Shoot with OfMe ›</a>
+      </div>
+      <div class="card">
+        <div class="ico" style="background:#DDF3EF">🔒</div>
+        <h3>Privacy built in</h3>
+        <p>Photos are encrypted in transit and in storage, and they go to the customer's album, not the photographer's camera roll.</p>
+        <a href="https://ofmephotos.com/privacy.html">Privacy Policy ›</a>
+      </div>
     </div>
   </section>
 
-  <section>
-    <h2>Contact</h2>
-    <p>General and business enquiries:<br>
-      <a href="mailto:management@beametechnologies.com">management@beametechnologies.com</a></p>
-    <p>Customer support:<br>
-      <a href="mailto:support@beametechnologies.com">support@beametechnologies.com</a></p>
+  <div class="strip" aria-label="OfMe sessions">
+    <figure>
+      <video muted loop playsinline autoplay preload="none" poster="/media/clip2-poster.webp" aria-hidden="true"><source src="/media/clip2.mp4" type="video/mp4"></video>
+      <figcaption>Real people. Real cameras. Real quick.</figcaption>
+    </figure>
+    <figure>
+      <video muted loop playsinline autoplay preload="none" poster="/media/clip3-poster.webp" aria-hidden="true"><source src="/media/clip3.mp4" type="video/mp4"></video>
+      <figcaption>Any place. Any hour. Any weather.</figcaption>
+    </figure>
+    <figure>
+      <video muted loop playsinline autoplay preload="none" poster="/media/clip5-poster.webp" aria-hidden="true"><source src="/media/clip5.mp4" type="video/mp4"></video>
+      <figcaption>Whatever the occasion. We shoot it.</figcaption>
+    </figure>
+  </div>
+
+  <section class="section wrap" id="company" aria-labelledby="co">
+    <div class="eyebrow">The company</div>
+    <h2 id="co">Beame Technologies LLC</h2>
+    <p class="sub">Beame Technologies develops and operates OfMe. We build the app, run the platform behind it, and support the customers and independent photographers who use it.</p>
+    <div class="facts">
+      <div class="fact"><div class="k">Legal name</div><div class="v">Beame Technologies LLC</div></div>
+      <div class="fact"><div class="k">Organized in</div><div class="v">Wyoming, USA</div></div>
+      <div class="fact"><div class="k">Operated from</div><div class="v">Florida, USA</div></div>
+      <div class="fact"><div class="k">Our product</div><div class="v"><a href="https://ofmephotos.com/">OfMe</a>, on the App Store and Google&nbsp;Play</div></div>
+    </div>
+
+    <div class="contact">
+      <h2>Get in touch</h2>
+      <p>Business, partnership and press questions come straight to our team.</p>
+      <a class="btn primary" href="mailto:management@beametechnologies.com">management@beametechnologies.com</a>
+      <p class="small">Using the app? <a href="https://ofmephotos.com/support.html">OfMe Support</a> is the fastest way to reach us.</p>
+    </div>
   </section>
+</main>
 
-  <footer>
-    <p>&copy; 2026 Beame Technologies LLC. All rights reserved.</p>
-  </footer>
+<footer class="wrap">
+  <nav>
+    <a href="https://ofmephotos.com/">OfMe</a> ·
+    <a href="https://ofmephotos.com/careers.html">Careers</a> ·
+    <a href="https://ofmephotos.com/support.html">Support</a> ·
+    <a href="https://ofmephotos.com/privacy.html">Privacy Policy</a> ·
+    <a href="https://ofmephotos.com/terms.html">Terms of Service</a>
+  </nav>
+  <div class="legal">© 2026 Beame Technologies LLC. All rights reserved. OfMe is a product of Beame Technologies LLC.</div>
+  <div class="tm">Apple and the App Store are trademarks of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</div>
+</footer>
 
-</div>
+<script>
+  // Play the clips only while on screen; never for people who asked for less motion.
+  (function () {
+    var vids = document.querySelectorAll('.strip video');
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      vids.forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
+      return;
+    }
+    if (!('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.play().catch(function () {}); } else { e.target.pause(); } });
+    }, { threshold: 0.25 });
+    vids.forEach(function (v) { v.removeAttribute('autoplay'); io.observe(v); });
+  })();
+</script>
 </body>
 </html>
